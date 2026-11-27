@@ -3,7 +3,7 @@ slug: /cloud/aws/storage/amazon-s3
 title: Amazon S3
 description: Discover Amazon S3 for scalable cloud storage with unmatched durability, robust performance, and cost-effective solutions for large files and videos.
 created: 2023-03-05
-updated: 2026-07-05
+updated: 2026-11-19
 ---
 
 ## Recent Announcements
@@ -520,3 +520,4 @@ To encrypt your objects before you send them to Amazon S3, use the Amazon S3 Enc
 - [Optimizing storage costs and query performance by compacting small objects | AWS Storage Blog](https://aws.amazon.com/blogs/storage/optimizing-storage-costs-and-query-performance-by-compacting-small-objects/)
 - [Copy data from an S3 bucket to another account and Region by using the AWS CLI - AWS Prescriptive Guidance](https://docs.aws.amazon.com/prescriptive-guidance/latest/patterns/copy-data-from-an-s3-bucket-to-another-account-and-region-by-using-the-aws-cli.html#copy-data-from-an-s3-bucket-to-another-account-and-region-by-using-the-aws-cli-tools)
 - [How an empty S3 bucket can make your AWS bill explode | by Maciej Pocwierz | Medium](https://medium.com/@maciej.pocwierz/how-an-empty-s3-bucket-can-make-your-aws-bill-explode-934a383cb8b1)
+- [Distributed, high-performance blob storage on SQLite - Zerodha Tech Blog](https://zerodha.tech/blog/high-performance-distributed-blob-storage/)

@@ -3,7 +3,7 @@ slug: /knowledge/youtube-podcasts-magazine-apps
 title: Youtube / Podcasts / Magazine / Apps
 description: Discover engaging YouTube channels, podcasts, and apps that explore science, technology, and exploration through captivating content and expert insights.
 created: 2023-03-05
-updated: 2026-11-14
+updated: 2026-11-21
 ---
 ## Youtube
 
@@ -593,6 +593,7 @@ Switching from your ISP’s DNS to public DNS services like Google DNS or Cloudf
 	- [MorpheApp · GitHub](https://github.com/morpheapp)
 - Pikashow
 - PPCine / freecine
+- Flix fox
 - https://github.com/recloudstream/cloudstream
 	- Shortcode - megarepo
 		- https://github.com/self-similarity/MegaRepo/

@@ -3,25 +3,26 @@ slug: /ideas/brainstorm/ai-ml-opportunities
 title: AI/ML Startup Opportunities
 description: Brainstorm list of AI and machine learning startup ideas including ChatGPT applications, AI assistants, content generation, and automation tools
 created: 2023-03-05
-updated: 2026-08-30
+updated: 2026-11-20
 ---
 
 ## AI/ChatGPT Ideas
 
 - **CodeRabbit Alternative** - Better pricing model (pay as you go instead of per-seat)
 - **SMS GPT Services** - Via SMS, get GPT assistance in Hindi
-  - MedGPT, FinanceGPT, LearningGPT, CounsellorGPT, ProfessorGPT
+	- MedGPT, FinanceGPT, LearningGPT, CounsellorGPT, ProfessorGPT
 - **AI Interview Preparation Platform** - Live tutor/AI assistant for interview prep
-  - Check communication skills, depth of knowledge
-  - New questions every time during interviews/tests
-  - Competitors: [Round1 AI Interview](https://www.grapevine.in/round1/interviews), [Remasto](https://remasto.com/), [Interviews by AI](https://interviewsby.ai/), [CareerElite](https://careerelite.ai/), [UnchartedCareer](https://unchartedcareer.com/)
+	- Check communication skills, depth of knowledge
+	- New questions every time during interviews/tests
+	- Competitors: [Round1 AI Interview](https://www.grapevine.in/round1/interviews), [Remasto](https://remasto.com/), [Interviews by AI](https://interviewsby.ai/), [CareerElite](https://careerelite.ai/), [UnchartedCareer](https://unchartedcareer.com/)
 - **AI Advertisement Generator** - Create adverts from text input
 - **AI Data Analytics Platform** - Give schema and model to LLM, ask questions in plain English
-  - Automate data analytics and data engineering tasks
-  - Automatically write efficient SQL queries
-  - No need for PowerBI reports / manual SQL / visualization creation
-  - Auto-choose best graphs/plots/visualization, add refresh intervals
-  - Smallest AI model that can be bundled with app, so as to do a specific task, like give a database username and password, and start talking to database via Natual language, or confluent mcp server that you write what you want in natural language and it writes the right command for you and give you results. Also if AI is running locally in the system/edge, then no data is going outside of your system, and everything works as required
+	- Automate data analytics and data engineering tasks
+	- Automatically write efficient SQL queries
+	- No need for PowerBI reports / manual SQL / visualization creation
+	- Auto-choose best graphs/plots/visualization, add refresh intervals
+	- Smallest AI model that can be bundled with app, so as to do a specific task, like give a database username and password, and start talking to database via Natual language, or confluent mcp server that you write what you want in natural language and it writes the right command for you and give you results. Also if AI is running locally in the system/edge, then no data is going outside of your system, and everything works as required
+- Live transcription live debugging, live copilot, live helper for teaching you scenarios and judging you
 
 ### Generative AI Content
 

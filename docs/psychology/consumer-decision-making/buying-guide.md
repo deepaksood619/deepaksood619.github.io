@@ -3,9 +3,10 @@ slug: /psychology/buying-guide
 title: Buying guides
 description: Explore essential buying guides to make informed choices on shoes, cars, and home essentials, ensuring durability and functionality with every purchase.
 created: 2026-01-10
-updated: 2026-11-15
+updated: 2026-11-20
 ---
 - **Buy less, choose it well, make it last**
+- Would you still buy if nobody ever sees it
 - Don't buy black or white items, it gets very dirty pretty fast
 	- Clothes / Shoes
 		- OnCloud Shoes

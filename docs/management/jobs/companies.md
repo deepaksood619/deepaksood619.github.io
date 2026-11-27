@@ -3,14 +3,14 @@ slug: /management/jobs/companies
 title: Key Global Companies Overview
 description: Explore major companies across technology, mobility, e-commerce, recruitment, and collaboration tools in this comprehensive guide.
 created: 2023-08-29
-updated: 2026-06-06
+updated: 2026-11-25
 ---
 - FAANGM / MAANG - Facebook, Apple, Amazon, Netflix, Google, Microsoft
 - WITCH - Wipro, Infosys, Tata Consultancy Services, Cognizant, HCL
 - Big 4 / Big-4 / Big4 - Accounting Firms - Deloitte, PricewaterhouseCoopers (PwC), KPMG, and EY
 - Big 3 / Big-3 / Big3 / MBB - Management Consulting - McKinsey & Company, Boston Consulting Group (BCG), Bain & Company
 
-### Mobility Companies
+## Mobility Companies
 
 - Ola
 - Uber
@@ -19,7 +19,7 @@ updated: 2026-06-06
 - Zoomcar
 - Rapido
 
-### E-commerce
+## E-commerce
 
 - Walmart
 - Flipkart
@@ -37,21 +37,21 @@ updated: 2026-06-06
 - Lowe's Companies, Inc.
 - https://www.greyorange.com/
 
-### Recruitment/ Hiring platform
+## Recruitment/ Hiring platform
 
 - LinkedIn
 - Indeed
 - Uplers
 - Naukri (Infoedge)
 
-### Collaboration tools
+## Collaboration tools
 
 - Atlassian
 - Asana
 - Zoom
 - Slack
 
-### Cloud services/Saas
+## Cloud services/Saas
 
 - Oracle Cloud Infrastructure (OCI)
 - VMware
@@ -66,7 +66,7 @@ updated: 2026-06-06
 - Cohesity
 - Rubrik
 
-### Communication
+## Communication
 
 - Slack
 - Zoom
@@ -74,13 +74,13 @@ updated: 2026-06-06
 - Twitter
 - Airtel X labs
 
-### Advertisement
+## Advertisement
 
 - media(dot) net
 - Adpushup
 - Kevel
 
-### Payments / Fintech
+## Payments / Fintech
 
 - Paypal
 - Visa
@@ -95,14 +95,14 @@ updated: 2026-06-06
 - Rupeek
 - ClearTax
 
-### Trading
+## Trading
 
 - Tower research capital
 - Upstox
 - Groww
 - Zerodha
 
-### Investment Banks/ Hedge funds and others
+## Investment Banks/ Hedge funds and others
 
 - De Shaw
 - Goldman Sachs
@@ -116,7 +116,7 @@ updated: 2026-06-06
 
 [wtf actually are Hedge Funds??? - YouTube](https://www.youtube.com/watch?v=ERV8TNe0Pl0)
 
-### Travel
+## Travel
 
 - Airbnb
 - OYO rooms
@@ -127,7 +127,7 @@ updated: 2026-06-06
 - Booking(dot)com
 - Agoda
 
-### Network/Hardware
+## Network/Hardware
 
 - Directi
 - Qualcomm
@@ -137,7 +137,7 @@ updated: 2026-06-06
 - Arista Networks
 - Palo Alto Networks
 
-### Gaming Industry
+## Gaming Industry
 
 - Dream 11
 - Cricbuzz
@@ -147,20 +147,20 @@ updated: 2026-06-06
 - Hike
 - Games24x7
 
-### Entertainment
+## Entertainment
 
 - Hotstar
 - Flock
 - Inmobi
 - Sharechat
 
-### Food delivery
+## Food delivery
 
 - Swiggy
 - Zomato
 - Dunzo
 
-### Logistics
+## Logistics
 
 - Rivigo
 - Delhivery
@@ -169,7 +169,7 @@ updated: 2026-06-06
 - Porter
 - Vahak
 
-### Analytics
+## Analytics
 
 - Fractal
 - Tredence
@@ -177,7 +177,7 @@ updated: 2026-06-06
 - Latentview
 - MuSigma
 
-### Telecom
+## Telecom
 
 - Ericsson
 - Nokia
@@ -185,7 +185,7 @@ updated: 2026-06-06
 - NEC
 - Radisys
 
-### Others
+## Others
 
 - [Synopsys \| EDA Tools, Semiconductor IP & Systems Verification](https://www.synopsys.com/)
 - [All-in-one HR Software for UK businesses \| Rippling UK](https://www.rippling.com/)

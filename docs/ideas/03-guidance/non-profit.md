@@ -3,7 +3,7 @@ slug: /ideas/non-profit
 title: Non Profit
 description: Experience a community-driven nonprofit that offers free breakfast and a transparent SAAS marketplace, empowering homeless individuals through pooled contributions.
 created: 2023-03-05
-updated: 2026-06-03
+updated: 2026-11-20
 ---
 **Homeless shelter run by homeless people**
 
@@ -194,3 +194,5 @@ Problems
 ## Others
 
 - [Fuelling change: A cookstove revolution for rural India is transforming into a scalable clean energy business - The Economic Times](https://m.economictimes.com/small-biz/sustainability/fuelling-change-how-greenways-cookstove-revolution-for-rural-india-is-transforming-to-scalable-clean-energy-business/amp_articleshow/125075167.cms)
+- Govt Budget website, how much is spent, and where whole money flows
+- Create a portal where whatever people say are written, and then validated in future if they were right or wrong.
