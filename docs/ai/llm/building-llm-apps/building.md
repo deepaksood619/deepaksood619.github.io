@@ -3,7 +3,7 @@ slug: /ai/llm/building-llm-apps/building
 title: Building
 description: Explore resources on building large language models from scratch with tutorials, articles, and videos to deepen your understanding of this cutting-edge technology.
 created: 2026-06-18
-updated: 2026-06-18
+updated: 2026-11-28
 ---
 - [Create a Large Language Model from Scratch with Python - Tutorial - YouTube](https://www.youtube.com/watch?v=UU1WVnMk4E8)
 - [Understanding Large Language Models - by Sebastian Raschka](https://magazine.sebastianraschka.com/p/understanding-large-language-models)
@@ -225,3 +225,5 @@ Ludwig enables you to apply state-of-the-art tabular, natural language processin
 - [How Meta animates AI-generated images at scale - Engineering at Meta](https://engineering.fb.com/2024/08/14/production-engineering/how-meta-animates-ai-generated-images-at-scale/)
 - [How LLMs Handle Infinite Context With Finite Memory \| Towards Data Science](https://towardsdatascience.com/llms-can-now-process-infinite-context-windows/)
 - [GitHub - OpenPipe/ART: Agent Reinforcement Trainer: train multi-step agents for real-world tasks using GRPO. Give your agents on-the-job training. Reinforcement learning for Qwen3.6, GPT-OSS, Llama, and more! · GitHub](https://github.com/OpenPipe/ART) ⭐ 11k
+- [Sparks of Weight-Space Programming: LLMs can natively read & write neural network weights](https://rikiyat.github.io/blog/weight-space-programming/)
+- 

@@ -3,12 +3,14 @@ slug: /parenting-fundamentals
 title: Parenting Fundamentals
 description: Core parenting principles, foundational questions, and essential concepts for raising children
 created: 2026-06-24
-updated: 2026-06-25
+updated: 2026-11-27
 ---
 
 "The children are always ours, every single one of them, all over the globe; and I am beginning to suspect that whoever is incapable of recognizing this may be incapable of morality." -- James Baldwin
 
 When you come from nothing, you want to give your kids everything. Then you realize giving them everything teaches them nothing. -- Taylor Swift
+
+Nobody warns you that the hardest part of parenting is tying not to lose your shit when your child loses their shit but you want to teach them to not lose their shit but you're still learning how to not lose your shit and now we're all losing our shit.
 
 ## Core Principles
 
