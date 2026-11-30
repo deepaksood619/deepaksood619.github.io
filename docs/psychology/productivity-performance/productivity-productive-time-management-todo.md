@@ -3,7 +3,7 @@ slug: /psychology/productivity-productive-time-management-todo
 title: Productivity / Productive / Time Management / TODO
 description: Boost your productivity and time management skills with effective strategies and insights to prioritize tasks and enhance focus for better results.
 created: 2023-03-05
-updated: 2026-06-27
+updated: 2026-11-23
 ---
 Productivity isn't everything, but, in the long run, it is almost everything -- Economist Paul Krugman, in The Age of Diminished Expectations
 
@@ -151,6 +151,14 @@ Cognitive neuro ergonomics
 [Humans and multitasking - How much can we do simultaneously? | DW Documentary](https://www.youtube.com/watch?v=aK3lhinHd_8)
 
 Do - Monotasking
+
+### Buying Back Time
+
+**1.Your Buyback Rate.** Divide your annual income by about **2,000 working hours**, then divide by four. If handing a task over costs less than that per hour, it’s usually worth doing.
+
+**2.The DRIP Matrix.** Sort every task by two questions: does it create value, and does it give you energy or drain it? Try it on a typical week. List your tasks, place each one in a box, and compare what it would cost to hand over against your Buyback Rate.
+
+[How much of your life can you outsource? - Dezerv](https://www.dezerv.in/blog/how-much-of-your-life-can-you-outsource/)
 
 ## Tools
 

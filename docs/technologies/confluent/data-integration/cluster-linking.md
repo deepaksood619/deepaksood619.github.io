@@ -3,7 +3,7 @@ slug: /technologies/confluent/cluster-linking
 title: Cluster Linking for Data Replication
 description: Discover how Cluster Linking enables seamless data replication across clusters with Confluent Cloud for enhanced availability and sharing.
 created: 2026-03-04
-updated: 2026-09-07
+updated: 2026-11-30
 ---
 Cluster Linking allows you to directly connect clusters and perfectly mirror topics, consumer offsets, and ACLs from one cluster to another.
 
@@ -121,3 +121,4 @@ Consumer group prefixing cannot be enabled for bidirectional links. Setting `co
 - [Cluster Linking on Confluent Cloud for data sharing across multi-region clusters | Confluent Documentation](https://docs.confluent.io/cloud/current/multi-cloud/cluster-linking/index.html)
 - [Managing and Configuring Cluster Links on Confluent Cloud \| Confluent Documentation](https://docs.confluent.io/cloud/current/multi-cloud/cluster-linking/cluster-links-cc.html)
 - [Manage Mirror Topics for Cluster Linking on Confluent Platform \| Confluent Documentation](https://docs.confluent.io/platform/current/multi-dc-deployments/cluster-linking/mirror-topics-cp.html)
+- [Migrate data with Cluster Linking on Confluent Cloud \| Confluent Documentation](https://docs.confluent.io/cloud/current/multi-cloud/cluster-linking/migrate-cc.html)

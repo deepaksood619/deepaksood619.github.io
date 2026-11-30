@@ -3,7 +3,7 @@ slug: /ai/llm/prompting/prompt-examples
 title: Prompt Examples
 description: Discover a versatile collection of prompt examples for education, AI applications, and effective learning tools to enhance your creativity and productivity.
 created: 2026-06-18
-updated: 2026-09-19
+updated: 2026-11-24
 ---
 - [personal-tutor-prompt](education/product-concepts/personal-tutor-prompt.md)
 - [quiz-app-prompt](education/product-concepts/quiz-app-prompt.md)
@@ -633,6 +633,8 @@ Please structure your output as follows:
 - **Micro Risk Assessment**: Highlight specific equity vulnerabilities (e.g., overexposure to the Technology sector, specific company RSUs/ESPPs, or overlapping mutual fund holdings).
 - **Actionable Recommendations**: Provide exact, tactical rebalancing suggestions (e.g., specific asset classes or sectors to trim, accumulate, or hold) to optimize the portfolio for better risk-adjusted returns without triggering unnecessary tax events.
 - **Everything else:** Any other thing that is relevant
+
+[Anyone come across a prompt that analyzes an investment portfolio exclusively and makes recommendations on buy /sell etc?](https://www.reddit.com/r/PromptEngineering/comments/1txavtz/anyone_come_across_a_prompt_that_analyzes_an/)
 
 ## Master Synthesis Prompt
 

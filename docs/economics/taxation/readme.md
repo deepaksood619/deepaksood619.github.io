@@ -3,7 +3,7 @@ slug: /economics/taxation/readme
 title: Taxation
 description: Explore essential topics on taxation, including income tax, deductions, GST, and foreign residency to optimize your financial planning and compliance.
 created: 2025-02-05
-updated: 2026-07-25
+updated: 2026-11-24
 ---
 - [Returns / Tax / Taxes / ITR](economics/taxation/returns-tax-taxes-itr.md)
 - [Income Tax](economics/taxation/income-tax.md)
@@ -18,4 +18,5 @@ updated: 2026-07-25
 - [Business Entity Taxation in India](economics/taxation/business-entity-taxation-india.md)
 - [Clubbing of Income](economics/taxation/clubbing-of-income.md)
 - [ESOP Exercise Tax and the Dry Tax Trap in India](economics/taxation/esop-exercise-tax-dry-tax-trap-india.md)
+- [Foreign RSU Vesting in Indian Payroll - Perk, Net Proceeds and Who Gets the Tax](economics/taxation/rsu-vesting-india-payroll-net-proceeds.md)
 - [Section 80G - Donations and NGO Registration](economics/taxation/section-80g-donations-ngo.md)

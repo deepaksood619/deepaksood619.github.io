@@ -13,6 +13,8 @@ This file provides guidance to Claude Code (claude.ai/code) when working with co
 
 **Office folder guidance (local only):** `docs/office/` holds private work and personal records and is gitignored. Its layout, conventions and handling rules are in `docs/office/CLAUDE.md`, which is loaded automatically when working inside that folder and is never committed. This pointer in `CLAUDE.md` is the single permitted outward reference to `docs/office/`; it does not apply to notes under `docs/`.
 
+**Personal files go in `docs/office/`, never at the repo root or elsewhere in `docs/`.** Anything personal that Claude generates for the user (trip and flight research, bookings, family or finance details, scraped results saved for reuse) must be written as a new file inside `docs/office/` so it is gitignored and never committed or published. Creating new files there is fine; still never read or edit existing `docs/office/` files without explicit approval. If unsure whether something is personal, ask before saving it in the public `docs/` tree.
+
 ## Never commit unless explicitly asked
 
 **Do not run `git commit` (or `git push`) in this repo unless the user explicitly asks in that message.** This overrides any general "commit after finishing work" habit or global instruction. Leave edits and new files uncommitted in the working tree and say so; the user commits themselves or asks. Approval for one commit does not carry over to the next. (Set Nov 2026 after a commit was made unasked and had to be reverted with `git reset`.)

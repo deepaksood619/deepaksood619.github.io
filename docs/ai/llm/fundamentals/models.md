@@ -3,7 +3,7 @@ slug: /ai/llm/fundamentals/models
 title: Models
 description: Explore generative and discriminative models, their differences, types like voice models, and how they learn to generate and classify data effectively.
 created: 2026-06-18
-updated: 2026-10-22
+updated: 2026-11-20
 ---
 - [voice-models](ai/llm/fundamentals/voice-models.md)
 
@@ -196,6 +196,11 @@ Based on March 2026 data, **GPT-5.4-mini is a newer, more advanced "small" mod
 - [krutrim-ai-labs/Krutrim-2-instruct · Hugging Face](https://huggingface.co/krutrim-ai-labs/Krutrim-2-instruct)
 - [Try NVIDIA NIM APIs](https://build.nvidia.com/models)
 	- grab a free API key - It runs on a generous free-tier limit, perfect for indie hackers prototyping and testing without burning through cash or managing GPU clusters
+- [New Frontier: Time Series Foundation Models - YouTube](https://www.youtube.com/watch?v=4JFjXlImmGY)
+- [World Models Are Here - YouTube](https://www.youtube.com/watch?v=c3vzgjluF4o)
+- [Tabular Foundation Models Transforms Structured Data - YouTube](https://www.youtube.com/watch?v=bu8lbvquChA)
+- [Why are decision models so popular? - YouTube](https://www.youtube.com/watch?v=eqfZcEeoK1o)
+- [Data for AI - YouTube](https://www.youtube.com/watch?v=8fXkswM_EOg)
 
 | Model                                                                             | Parameters | Size  |
 | --------------------------------------------------------------------------------- | ---------- | ----- |

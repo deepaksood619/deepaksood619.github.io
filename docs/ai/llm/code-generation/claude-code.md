@@ -3,7 +3,7 @@ slug: /ai/llm/code-generation/claude-code
 title: Claude Code
 description: Comprehensive guide to Claude Code - installation, features, skills, commands, frameworks, best practices, and creating custom skills
 created: 2026-06-18
-updated: 2026-11-13
+updated: 2026-11-26
 ---
 Claude Code is an agentic coding tool that lives in your terminal, understands your codebase, and helps you code faster.
 
@@ -74,6 +74,7 @@ claude update
 11. **Compaction:** Compress long conversations to save tokens
 12. **Subagents:** Spawn parallel agents for complex tasks
 13. [Claude Managed Agents](https://claude.com/blog/claude-managed-agents)
+14. [Introducing Claude Ship \| Claude by Anthropic](https://claude.com/resources/articles/introducing-claude-ship)
 
 See [Harness](ai/llm/code-generation/harness.md) for the underlying planning/context/sub-agent scaffolding that Claude Code and similar tools are built on.
 
@@ -663,3 +664,5 @@ As more code ships through agents, the bottleneck shifts away from writing code 
 	- [lmsh — Natural Language Shell \| claude-code-tools](https://pchalasani.github.io/claude-code-tools/tools/lmsh/)
 - [The /grill-me Skill](https://www.aihero.dev/skills-grill-me)
 - [Find Skills — AI Agent Skill by Vercel Labs \| AgenticSkills](https://agenticskills.io/skills/find-skills)
+- Artifacts
+	- [Felix's Demo Apps](https://claude.ai/artifact/9j53nCVcrSdZyCHtxUZkWJ)
