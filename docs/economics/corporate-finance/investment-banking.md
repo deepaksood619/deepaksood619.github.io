@@ -3,7 +3,7 @@ slug: /economics/corporate-finance/investment-banking
 title: Investment Banking
 description: Explore investment banking, where professionals assist in capital creation, securities underwriting, mergers, and acquisitions for companies and governments.
 created: 2023-03-05
-updated: 2026-06-09
+updated: 2026-11-28
 ---
 [Careers in finance - Investment Banking (Part 2) - YouTube](https://www.youtube.com/watch?v=3ivP6-y8tN8&ab_channel=ZerodhaVarsity)
 
@@ -64,6 +64,7 @@ https://www.investopedia.com/articles/markets/011116/worlds-top-10-private-equit
 - QED Investors / qedinvestors (Nigel Morris founder of capital one)
 - PhillipCapital
 - Macquarie Capital (via Macquarie Group)
+- [Malpani Ventures \| Funding frugal innovation in India](https://www.malpaniventures.com/)
 
 The main Private Equity firms operating in India
 
@@ -130,7 +131,7 @@ https://en.wikipedia.org/wiki/LBO_valuation_model
 
 https://www.investopedia.com/terms/p/privateequity.asp
 
-## Venture Capital
+## Venture Capital / Venture Fund
 
 Venture capital (VC) is a form of private equity and a type of financing that investors provide to [startup](https://www.investopedia.com/terms/s/startup.asp) companies and small businesses that are believed to have [long-term growth](https://www.investopedia.com/terms/l/longtermgrowth.asp) potential. Venture capital generally comes from well-off investors, investment banks, and any other financial institutions. However, it does not always take a monetary form; it can also be provided in the form of technical or managerial expertise. Venture capital is typically allocated to small companies with exceptional growth potential, or to companies that have grown quickly and appear poised to continue to expand.
 

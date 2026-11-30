@@ -3,7 +3,7 @@ slug: /parenting-resources
 title: Parenting Resources
 description: Curated collection of books, apps, YouTube channels, and educational resources for parents
 created: 2026-06-24
-updated: 2026-10-03
+updated: 2026-11-28
 ---
 
 ## Books
@@ -38,6 +38,9 @@ updated: 2026-10-03
 - Kids game
 - Coloring
 - Piano
+- [ClockwiseTV \| Screen Time App for Kids Ages 8-12](https://www.clockwisetv.com/)
+	- **Time's up, screen's off - The session ends and the app closes.**
+	- [I'm Finally Doing It. - YouTube](https://youtu.be/oe2fTSL85jA?si=9DCzUUj4NkXH9moB)
 
 ## Youtube Channels
 

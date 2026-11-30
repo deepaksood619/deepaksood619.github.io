@@ -3,7 +3,7 @@ slug: /book-summaries/books-to-read
 title: Books
 description: Discover a curated collection of book resources, summaries, and diverse genres including speculative fiction, magical realism, and essential marketing reads.
 created: 2023-03-05
-updated: 2026-01-25
+updated: 2026-11-28
 ---
 ## Resources
 
@@ -127,7 +127,6 @@ updated: 2026-01-25
 - The Power of Habit: Why We Do What We Do in Life and Business - Charles Duhigg
 - The Richest Man in Babylon - George Clason
 - The art of thinking clearly
-- The art of war
 - The book thief
 - The future of capitalism - paul collier
 - The God Delusion by Richard Dawkins
@@ -246,8 +245,36 @@ https://en.wikipedia.org/wiki/Bhagavad_Gita
 
 Now, I am become death, destroyer of worlds. -- Bhagavad Gita
 
+## Chinese Books
+
+- The art of war - Sun Tzu
+	- Wars are won before the first strike
+	- The victor wins first in the mind-long before drawing the sword
+	- Reacting out of fear is the mark of someone who has already lost
+	- You enter your battles without choosing the battlefield, and that is why you lose
+- Tao Te Ching - Lao Tzu
+	- Water wears away stone without rushing
+	- It wins through persistence, not brute force
+	- What is too rigid is the first to break
+	- You want quick results, but you give up on the third day
+	- Consistency is stronger than intense effort that quickly fades
+- The Analects - Confucius
+	- What you repeat every day when no one is watching shapes you
+	- True character is forged where there is no audience or applause
+	- The only thing that matters is who you are when you are alone
+	- Everything else is a performance for others
+- The Book of Changes - I Ching
+	- Nothing stays still-not even you
+	- Living on autopilot does not stop time; it only leaves your life at the mercy of the current
+	- You may feel at rest, but the current is slowly carrying you away
+	- If you do not choose your direction, someone else will choose it for you
+- The 36 Stratagems - Chinese Treatise
+	- An ancient guide to deceiving, distracting, and controlling others without them noticing
+	- The greatest danger is failing to realize that this strategy is already being used against you
+	- You are distracted by screens and noise so that you never look within yourself
+	- That is how you fall into the trap without even noticing
+
 ## Others
 
-[List of books banned in India - Wikipedia](https://en.wikipedia.org/wiki/List_of_books_banned_in_India)
-
-[top novels of all time - Google Search](https://www.google.com/search?q=top+novels+of+all+time)
+- [List of books banned in India - Wikipedia](https://en.wikipedia.org/wiki/List_of_books_banned_in_India)
+- [top novels of all time - Google Search](https://www.google.com/search?q=top+novels+of+all+time)
