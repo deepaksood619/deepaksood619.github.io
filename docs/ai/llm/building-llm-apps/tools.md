@@ -42,7 +42,7 @@ updated: 2026-08-08
 - Midjourney
 - [**Gemini** - Google DeepMind](https://deepmind.google/technologies/gemini)
     - [Google Bard update: Image generation and Gemini Pro adds more languages](https://blog.google/products/bard/google-bard-gemini-pro-image-generation/)
-- [Stable Diffusion Online](https://stablediffusionweb.com/) - [Stability AI](https://stability.ai/) - Generation of unique, realistic, high-quality images, art, logos, and designs
+- [Yeri AI (formerly Stable Diffusion Online)](https://yeri.ai/) - [Stability AI](https://stability.ai/) - Generation of unique, realistic, high-quality images, art, logos, and designs
 - Amazon Bedrock
 - Amazon Titan - Amazon Titan FMs are a family of models built by Amazon that are pretrained on large datasets, which makes them powerful, general-purpose models
 - AI21 labs - Jurassic-2 - Multilingual LLMs for text generation in Spanish, French, German, Portuguese, Italian, and Dutch
