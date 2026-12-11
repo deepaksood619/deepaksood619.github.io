@@ -3,7 +3,7 @@ slug: /devops/ides/mac
 title: Essential Mac Shortcuts and Tips
 description: Discover essential Mac shortcuts for screenshots, quick commands, and more to enhance your productivity and streamline your workflow.
 created: 2023-03-05
-updated: 2026-10-22
+updated: 2026-12-11
 ---
 Apple's built-in **Universal Control** feature
 
@@ -316,8 +316,8 @@ brew services cleanup
 ### brew install
 
 - **brew install pygments**
-- **brew install pre-commit**
-- **brew install awscki**
+- **brew install pre-commit awscli**
+- **brew install awscli**
 - ~~tmux~~
 - tldr
 - watch
@@ -336,8 +336,8 @@ brew services cleanup
 - thefuck - https://github.com/nvbn/thefuck
 - tldr - https://tldr.sh https://github.com/tldr-pages/tldr
 - rename
-- maccy
-- bluesnooze - https://github.com/odlp/bluesnooze
+- **maccy**
+- **bluesnooze** - https://github.com/odlp/bluesnooze
 	- Sleeping Mac = Bluetooth off
 
 #### Clipboard Manager (maccy)
@@ -350,6 +350,7 @@ brew services cleanup
 		- Paste automatically
 		- Search - Fuzzy
 		- Storage > Size - 999
+	- Don't enable notifications of maccy, so every paste doesn't show notification
 	- SHIFT (⇧) + COMMAND (⌘) + C to popup Maccy or click on its icon in the menu bar.
 	- To disable Maccy and ignore new copies, click on the menu icon with OPTION (⌥) pressed.
 	- To ignore only the next copy, click on the menu icon with OPTION (⌥) + SHIFT (⇧) pressed.
@@ -496,7 +497,7 @@ model = gemini-2.5-flash
 - reopen last closed window iterm2
 	- cmd+z
 	- Method 3: Use system-level restore
-		- Go to System Preferences > General and turn off "Close windows when quitting an app.".
+		- Go to Mac System Preferences > Desktop and Dock > Search for and turn off "Close windows when quitting an app.".
 		- Already - In iTerm2 preferences, go to General and set Startup to "Use system window restoration settings".
 		- When you quit iTerm2, the OS should save your windows. You can then reopen them from the Dock or by using the System Preferences > Recent Items menu.
 	- **Preferences - Profile - Session (can search for undo)** - Undo can revive a session that has closed up to (default is 5 sec) increase to 120 seconds

@@ -35,5 +35,6 @@ The tax on the withheld shares is **Indian income tax**, deducted by the Indian 
 - Generic text found online claiming "federal tax" on RSUs can be credited via Form 67 should be checked against the actual statement first - one such text quoted a figure (exactly 40% of gross) that was not on the statement.
 
 ## Related
+
 - [ESOP Exercise Tax and the Dry Tax Trap in India](economics/taxation/esop-exercise-tax-dry-tax-trap-india.md)
 - [Taxation - Foreign](economics/taxation/taxation-foreign.md)

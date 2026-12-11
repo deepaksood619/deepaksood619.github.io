@@ -3,7 +3,7 @@ slug: /ai/llm/fundamentals/models
 title: Models
 description: Explore generative and discriminative models, their differences, types like voice models, and how they learn to generate and classify data effectively.
 created: 2026-06-18
-updated: 2026-11-20
+updated: 2026-12-04
 ---
 - [voice-models](ai/llm/fundamentals/voice-models.md)
 
@@ -201,6 +201,7 @@ Based on March 2026 data, **GPT-5.4-mini is a newer, more advanced "small" mod
 - [Tabular Foundation Models Transforms Structured Data - YouTube](https://www.youtube.com/watch?v=bu8lbvquChA)
 - [Why are decision models so popular? - YouTube](https://www.youtube.com/watch?v=eqfZcEeoK1o)
 - [Data for AI - YouTube](https://www.youtube.com/watch?v=8fXkswM_EOg)
+- [GLM-5.3 - Overview - Z.AI DEVELOPER DOCUMENT](https://docs.z.ai/guides/llm/glm-5.3)
 
 | Model                                                                             | Parameters | Size  |
 | --------------------------------------------------------------------------------- | ---------- | ----- |
