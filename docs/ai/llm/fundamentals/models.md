@@ -3,7 +3,7 @@ slug: /ai/llm/fundamentals/models
 title: Models
 description: Explore generative and discriminative models, their differences, types like voice models, and how they learn to generate and classify data effectively.
 created: 2026-06-18
-updated: 2026-12-04
+updated: 2026-12-05
 ---
 - [voice-models](ai/llm/fundamentals/voice-models.md)
 
@@ -357,6 +357,7 @@ So... what's the deal with TTMs?
 
 - [benchmarking-monitoring](ai/llm/evaluation-monitoring/benchmarking-monitoring.md)
 	- [**LLM Leaderboard - Best Text & Chat AI Models Compared**](https://arena.ai/leaderboard/text)
+- [LLM Architecture Gallery \| Sebastian Raschka, PhD](https://sebastianraschka.com/llm-architecture-gallery/)
 - [Explore GPTs](https://chatgpt.com/gpts)
 - [vector-embeddings](ai/ml-algorithms/vector-embeddings.md)
 - [Should You Use Open Source Large Language Models? - YouTube](https://www.youtube.com/watch?v=y9k-U9AuDeM&ab_channel=IBMTechnology)

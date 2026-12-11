@@ -3,11 +3,11 @@ slug: /languages/java/intro
 title: Intro
 description: Explore the Java Memory Model and Jakarta EE, essential for concurrent programming and enterprise features, to enhance your Java applications.
 created: 2023-03-05
-updated: 2023-12-05
+updated: 2026-12-03
 ---
 ## Installation
 
-## brew install java
+`brew install java`
 
 ## Java Memory Model
 
@@ -29,3 +29,8 @@ Examples of contexts in which Jakarta EE referencing runtimes are used are:[e-co
 https://en.wikipedia.org/wiki/Jakarta_EE
 
 https://jakarta.ee
+
+## Links
+
+- [State of Java \| Datadog](https://www.datadoghq.com/state-of-java/)
+- amazon corretto - a no-cost, multiplatform, production-ready distribution of the Open Java Development Kit (OpenJDK) with long-term support from Amazon. It is certified as compatible with the Java SE standard and is used internally by Amazon across thousands of production services.

@@ -3,9 +3,11 @@ slug: /knowledge/quotes-proverbs/coding
 title: Coding
 description: Explore the world of coding, its impact on app development, and the rise of no-code platforms shaping the future of technology.
 created: 2023-03-05
-updated: 2026-07-05
+updated: 2026-12-07
 ---
 **GenAI - You can outsource your thinking, but not your understanding**
+
+**harvest now, decrypt later**
 
 Only ~0.3% of the world's population today can code, and this small group has built all of the world's ~6.3 million mobile apps. Which means that 99.7% of the world fully depends on 0.3%, which is huge
 

@@ -343,6 +343,8 @@ updated: YYYY-MM-DD
 ---
 ```
 
+**YAML safety (a recurring break):** never put `:` (colon + space) or `#` inside an unquoted `title:` or `description:` value; YAML reads it as a nested key and the page fails to build. Rephrase (use `?`, `-`, a comma or `and`) or wrap the whole value in double quotes. Re-check `title`/`description` of every new file before saving.
+
 **Slug rules:**
 
 - **NEVER update existing slugs** - Changing a slug breaks all existing links to that page

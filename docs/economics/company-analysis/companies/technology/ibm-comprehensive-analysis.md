@@ -3,14 +3,16 @@ slug: /ibm-comprehensive-analysis
 title: IBM (International Business Machines) - Comprehensive Stock Analysis
 description: IBM Comprehensive Analysis
 created: 2026-07-28
-updated: 2026-07-28
+updated: 2026-12-02
 company: International Business Machines Corporation
 ticker: NYSE:IBM
 sector: Technology - IT Services & Consulting
 analysis_type: comprehensive
-date: 2026-07-28
+date: 2026-12-02
 analyst: Claude (LLM-generated)
 data_sources:
+  - StockAnalysis (Dec 2026 refresh)
+  - IBM Q3 2026 results (SEC 8-K, Oct 21 2026)
   - Yahoo Finance
   - Finviz
   - StockAnalysis
@@ -18,12 +20,14 @@ data_sources:
   - CompaniesMarketCap
 tags: [stock-analysis, technology, enterprise-software, hybrid-cloud, AI, quantum-computing, dividend-stock]
 ---
-- **Analysis Date:** July 28, 2026
+- **Analysis Date:** December 2, 2026 (refreshed; original analysis July 28, 2026)
 - **Exchange:** NYSE
 - **Sector:** Technology - IT Services & Consulting
-- **Market Cap:** $212.20B (Large Cap)
-- **Current Price:** $225.23
+- **Market Cap:** $233.01B (Large Cap)
+- **Current Price:** $246.54 (close Dec 1, 2026)
 - **52-Week Range:** $199.19 - $332.46
+
+> **December 2026 refresh:** the price has recovered about 9% from the July analysis ($225.23 to $246.54) after a Q3 2026 beat and a raised free-cash-flow outlook. See the [Update Log](#update-log) at the bottom for the changed numbers. The sections below keep their July 28, 2026 wording and figures unless the Update Log says otherwise.
 
 ## Executive Summary
 
@@ -730,6 +734,52 @@ IBM represents a **turnaround value play** for patient investors seeking dividen
 
 **Overall Assessment:** **3 out of 5 stars** - Decent income investment with turnaround potential, but not a compelling growth opportunity. Suitable for defensive/income portfolios seeking technology exposure with downside protection from dividend yield.
 
+## Update Log
+
+### December 2, 2026 refresh (post Q3 2026 earnings)
+
+**Market data (StockAnalysis.com, accessed Dec 2, 2026; price is the Dec 1 close, pre-market Dec 2 was $246.00):**
+
+| Metric | Jul 28, 2026 | Dec 2, 2026 | Change |
+|--------|--------------|-------------|--------|
+| Price | $225.23 | $246.54 | +9.5% |
+| Market cap | $212.20B | $233.01B | +9.8% |
+| P/E (TTM) | 19.98 | 21.03 | multiple up with price |
+| Forward P/E | 17.24 | 18.86 | up |
+| Dividend / yield | 3.13% | $6.76 / 2.74% | yield down as price rose; ex-dividend Nov 10, 2026 |
+| Payout ratio | ~60% | 57.66% | slightly lower |
+| Revenue (TTM) | $69.09B (+7.9%) | $69.87B (+6.8%) | |
+| Net income (TTM) / EPS | $10.71B / $11.27 | $11.17B / $11.72 | |
+| Free cash flow (TTM) | $12.05B | $14.66B (OCF $15.83B, capex $1.18B) | FCF yield 6.29% |
+| Total debt / Debt-to-equity | $65.27B / 1.89 | $67.14B / 1.85 | debt up, ratio slightly down |
+| Cash / net debt | not recorded | $11.06B / $56.08B | |
+| ROE | 34.46% | 34.77% | |
+| Beta (5Y) | 0.68 | 0.78 | |
+| Analyst consensus | $245.33 | Buy (26 analysts), average target $260.52 (+5.7%) | |
+| 50-day / 200-day MA | n/a | $237.70 / $243.82 | price above both |
+| Shares outstanding | 942M | 945.12M (+0.71% YoY) | buyback shrinkage not visible |
+
+**Q3 2026 results (reported Oct 21, 2026; IBM 8-K and press coverage):**
+
+- Revenue about $17.1B, up 5% (6% constant currency). Software $7.8B (+8%), Infrastructure $3.7B (+4%), Consulting flat.
+- Adjusted EPS $2.95, up 11% year over year, ahead of consensus of about $2.85-2.87 (sources differ slightly).
+- Q3 free cash flow about $3.0B (+$0.7B YoY); nine-month free cash flow $7.8B (+$0.6B).
+- Guidance: full-year constant-currency revenue growth kept at 4-5%; free-cash-flow outlook raised to growth of more than $1B year over year.
+- Mainframe: one outlet (Constellation Research) reports IBM Z revenue down 20% in Q3; management attributed this to deals that slipped from Q2 closing and called the Z17 cycle the strongest in the platform's history. Data caveat: I found only this one source for the -20% figure, and it sits oddly next to Infrastructure revenue up 4%, so treat it as unverified until checked against IBM's segment table.
+- Stock reaction: shares closed around $251.49 on Oct 21 and slipped after hours; outlets disagree on the size and direction of the next-day move (about -5% in one, an initial rise to about $255 that reversed in another).
+
+**What changed in the thesis:**
+
+- The July worry (mainframe timing, guidance credibility) was partly answered: guidance held, free cash flow outlook went up, and software accelerated to +8%.
+- Valuation is less cheap than in July: forward P/E 18.9 vs 17.2, dividend yield 2.74% vs 3.13%, consensus upside +5.7% vs +9%.
+- Free cash flow yield (6.29%) and consistent coverage of the $6.76 dividend (payout 57.7%) are the main support.
+- Unchanged risks: $67B debt (Debt/EBITDA 3.74), flat Consulting, mainframe cyclicality, and modest growth versus software peers.
+- The July recommendation (Hold, add on dips) still reads consistently; the "dips below $215" entry level from July would now need roughly a 13% pullback from $246.54.
+
+**Not refreshed in this update (still July 28, 2026 data):** peer comparison table, shareholding percentages, segment revenue mix percentages, and the technical indicators (RSI, MACD). Refresh these before relying on them.
+
+**Data gaps:** the next earnings date is not shown on the source page (the last one listed is Oct 21, 2026); Q4 2026 results are expected in January 2027.
+
 ## Disclaimer
 
 This analysis is for educational and informational purposes only and does not constitute investment advice. The IT services industry is subject to rapid technological change, competitive dynamics, macroeconomic cycles, and execution risks. IBM's transformation strategy remains unproven and faces significant competitive and operational challenges. Past performance does not guarantee future results. Conduct your own due diligence and consult a qualified financial advisor before making investment decisions. This analysis is based on publicly available information as of July 28, 2026 and may not reflect subsequent developments.
@@ -742,3 +792,10 @@ This analysis is for educational and informational purposes only and does not co
 - Motley Fool (July 28, 2026) - Investment thesis, analyst sentiment, Q2 2026 crash analysis
 - CompaniesMarketCap (July 28, 2026) - Market cap ranking, peer comparisons, historical trends
 - Company filings and analyst reports (Various dates, July 2026)
+- StockAnalysis.com (Dec 2, 2026) - price, valuation, statistics, analyst consensus for the December refresh
+- IBM Q3 2026 results, SEC Form 8-K exhibit 99.1, Oct 21, 2026: https://www.sec.gov/Archives/edgar/data/0000051143/000005114326000093/ibm-20261021xex991.htm (accessed Dec 2, 2026)
+- Constellation Research, Zacks and Finviz coverage of IBM Q3 2026 (accessed Dec 2, 2026)
+
+**Data Timestamp:** Dec 2, 2026 (Price: $246.54 at Dec 1 close, Market Cap: $233.01B)
+
+**Next Update Recommended:** After Q4 2026 earnings (expected January 2027)

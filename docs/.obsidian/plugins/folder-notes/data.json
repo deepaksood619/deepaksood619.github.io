@@ -142,5 +142,6 @@
   "fvGlobalSettings": {
     "autoUpdateLinks": false
   },
-  "hideFolderNoteNameInPath": false
+  "hideFolderNoteNameInPath": false,
+  "fileExplorerRevealMargin": 4
 }

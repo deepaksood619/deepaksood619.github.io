@@ -3,7 +3,7 @@ slug: /ai/agi
 title: AGI (Artificial General Intelligence)
 description: Explore AGI, the future of artificial intelligence, and its implications for jobs, ethics, and the potential intelligence explosion beyond human capabilities.
 created: 2023-03-05
-updated: 2026-10-03
+updated: 2026-12-02
 ---
 **Future of Jobs - You can outsource the thinking but not the understanding**
 
@@ -100,3 +100,5 @@ One day, frontier AI research used to be done by meat computers in between eatin
 - [Superintelligence is a Fairy Tale. But Chasing It Can Still Cause Harm. - Cal Newport](https://calnewport.com/superintelligence-is-a-fairy-tale-but-chasing-it-can-still-cause-harm/)
 - [Dario Amodei — We Must Pace the Frontier](https://darioamodei.com/post/we-must-pace-the-frontier)
 - [MIT Explains the 12 Possible Endings for AI - YouTube](https://youtu.be/FLcrvMfHUJM?si=pl9-SJQyj5SKeFe_)
+- [The AI Alignment Problem & Its Solutions, with Aza Raskin - YouTube](https://www.youtube.com/watch?v=4Id5aTlYkHg)
+	- Anthropomorphizing Al is a huge mistake. It creates the illusion that no one is really responsible for any havoc created by "rogue" agents. Which is exactly what the Al tech companies would love for everyone to believe. If somebody's job is to train guard dogs, but you know those trained dogs will inevitably bite mail carriers°, children, other dogs, and ultimately gather together as a pack to hunt down people, uh... would we not go question the dog trainer and make them explain their training procedures and why it always fails?

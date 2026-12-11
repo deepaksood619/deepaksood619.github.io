@@ -147,6 +147,11 @@ Open two instance of same application - **open -n MQTT.fx.app**
     - Window: Open Folders In New Window - On
 
 - **Google Drive for mac**
+- Whatsapp mac app
+- Freedownloadmanager - FDM
+	- Preferences
+		- Start downloading without confirmation
+		- Default Download Folder - Fixed default download folder
 - ~~bittorrent web~~
 - ~~Popcorn~~
 	- sudo xattr -cr /Applications/Popcorn-Time.app
@@ -440,6 +445,9 @@ Unchecking the "**Play user interface sound effects**" doesn't disable all sound
 			- ^NSMIDCP - Never
 			- NASDAQ Composite - Never
 			- ^SPX - Never
+	- battery
+		- prevent automatic sleeping on power adapter when the display is off
+		- optimise video streaming while on battery
 
 #### Setting up Shell
 

@@ -3,7 +3,7 @@ slug: /education/pedagogy/schooling
 title: Customized School Comparison Guide
 description: Discover a tailored list of schools based on location, age, preferences, and budget to find the perfect educational fit for your child.
 created: 2025-04-27
-updated: 2026-08-22
+updated: 2026-12-02
 ---
 ## Finding perfect school prompt
 
@@ -83,6 +83,8 @@ If certain data points are missing for a school, mention "**Information Not Avai
 
 - Footprints
 - Kidzee Noida
+- [What a Day in a Japanese Daycare is like - YouTube](https://www.youtube.com/watch?v=ylapUBDuC6E)
+- [What a Japanese Childcare Centre is Like - YouTube](https://www.youtube.com/watch?v=1qRfqboYWNo)
 
 ## Noida Schools (Best schools in Noida)
 

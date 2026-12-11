@@ -3,7 +3,7 @@ slug: /computer-science/interview-question/system-design-uber-data-architecture
 title: Uber Data Architecture System Design
 description: Explore Uber's sophisticated data infrastructure, covering messaging, streaming, and OLAP for enhanced real-time decision-making.
 created: 2024-10-19
-updated: 2025-06-10
+updated: 2026-12-03
 ---
 Uber's real-time data infrastructure is a cornerstone of its business operations, processing massive amounts of data every day.
 
@@ -263,3 +263,4 @@ As Uber continues to scale, these technologies and strategies provide the founda
 - [What is Presto?](https://prestodb.io/docs/current/overview/concepts.html)
 - [How Zepto’s Data Team Built for 10-Minute Delivery](https://analyticsindiamag.com/ai-features/how-zeptos-data-team-built-for-10-minute-delivery/)
 - **[Which Data Architecture Should I Choose for My Workplace? — A Data Engineer’s Approach \| by Dr. Fatih Hattatoglu \| Academy Team \| Apr, 2025 \| Medium](https://medium.com/academy-team/which-data-architecture-should-i-choose-for-my-workplace-a-data-engineers-approach-f913b71d8ee6)**
+- [System Design: How Uber Tracks Your Driver's Location in Real Time 🚗 - YouTube](https://www.youtube.com/watch?v=Jl74fI6gjhI)

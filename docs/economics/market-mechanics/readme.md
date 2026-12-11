@@ -15,6 +15,7 @@ updated: 2026-08-01
 - [IPO Process](economics/market-mechanics/market-structure/ipo-process.md) - Initial public offering mechanics and subscription process
 - [Market Indicators](economics/market-mechanics/market-structure/market-indicators.md) - Volatility index (VIX), equity risk premium, CAPM, and market surveillance
 - [FPI Exit Scenario](economics/market-mechanics/market-structure/fpi-exit-scenario-nifty.md) - FPI vs DII ownership, domestic absorption capacity, and scenario-based Nifty 50 levels if foreign investors exit
+- [India Market Trend Oct-Dec 2026](economics/market-mechanics/market-structure/india-market-trend-oct-dec-2026.md) - Six-week Aftermarket Report digest: Nifty 22,600 to ~25,900, Fear & Greed, valuation, FII flows, long-term reading
 
 ## Technical Analysis
 

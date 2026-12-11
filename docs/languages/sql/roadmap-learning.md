@@ -3,7 +3,7 @@ slug: /languages/sql/roadmap-learning
 title: Roadmap / Learning
 description: Master SQL basics in Week 1 with essential commands like SELECT, INSERT, UPDATE, and DELETE, and dive into relational database structures.
 created: 2025-01-30
-updated: 2026-06-17
+updated: 2026-12-04
 ---
 ## Week 1: SQL Basics, Querying Fundamentals, and Migration Processes
 
@@ -306,6 +306,9 @@ updated: 2026-06-17
 	- [Solve SQL \| HackerRank](https://www.hackerrank.com/domains/sql)
 	- [The SQL Murder Mystery](https://mystery.knightlab.com)
 	- [3-Minute Quiz: What do you know about SQL performance?](https://use-the-index-luke.com/3-minute-test/mysql)
+	- [SQL Case Files - Best Free SQL Game \| Learn SQL Online Free](https://sqlcasefiles.com/)
+	- [Interactive SQL Game \| Learn SQL by Solving Detective Cases \| SQLNoir](https://www.sqlnoir.com/)
+	- [Lost at SQL - SQL learning game](https://lost-at-sql.therobinlord.com/)
 - Others
 	- [Select Star SQL](https://selectstarsql.com)
 	- [SQLChallenges](https://kendralittle.com/topics/sqlchallenges/)

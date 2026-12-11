@@ -577,6 +577,12 @@ This directory contains comprehensive company analyses, sector reports, peer com
 - [microsoft-comprehensive-analysis](economics/company-analysis/companies/technology/microsoft-comprehensive-analysis.md)
 - [qualcomm-comprehensive-analysis](economics/company-analysis/companies/technology/qualcomm-comprehensive-analysis.md)
 - [ibm-comprehensive-analysis](economics/company-analysis/companies/technology/ibm-comprehensive-analysis.md)
+  - **Type:** Comprehensive (refreshed Dec 2, 2026 after Q3 2026 earnings)
+  - **Ticker:** NYSE:IBM
+  - **Recommendation:** Hold / Cautious Buy on Dips (consensus Buy, 26 analysts, average target $260.52)
+  - **Highlights:** Q3 2026 beat (revenue +5%, software +8%, adjusted EPS $2.95), FCF outlook raised, TTM FCF $14.66B (6.3% yield), forward P/E 18.9, yield 2.74%
+  - **Data Date:** December 1, 2026 close (Price: $246.54, Market Cap: $233.01B)
+  - **Next Update:** After Q4 2026 earnings (January 2027)
 
 ## Other Global Stocks
 
