@@ -3,7 +3,7 @@ slug: /devops/ides/obsidian
 title: Exploring Obsidian Plugins and Extensions
 description: Discover essential plugins and extensions to enhance your Obsidian knowledge base experience for better productivity.
 created: 2023-03-05
-updated: 2026-11-18
+updated: 2026-12-12
 ---
 Obsidian is a powerful and extensible knowledge base that works on top of your local folder of plain text files.
 
@@ -178,8 +178,8 @@ claude mcp add-json obsidian-hybrid-search '{"command":"npx","args":["-y","-p","
 | Indent                                                   | `Ctrl/Cmd-]`                         |
 | Unindent                                                 | `Cmd-[`                              |
 | Jump into selected backlink                              | `Alt/Opt-Enter`                      |
-| Navigate forward                                         | `cmd+ctrl + ->`                      |
-| Naviagte back                                            | `cmd+ctrl + <-`                      |
+| Navigate forward                                         | `cmd + [`                            |
+| Naviagte back                                            | `cmd + ]`                            |
 | Add current date                                         | Insert current date (cmd + y)        |
 | Add checkbox                                             | `cmd + L`                            |
 | Delete the line                                          |                                      |
@@ -187,6 +187,8 @@ claude mcp add-json obsidian-hybrid-search '{"command":"npx","args":["-y","-p","
 | Strikethrough                                            | `cmd + shift + x`                    |
 | Copy current file path from system root (same as vscode) | `cmd + option + c`                   |
 | Reveal in Finder                                         | `cmd + opt + r`                      |
+| Toggle left sidebar                                      | `cmd + m`                            |
+| Toggle right sidebar                                     | `cmd + .`                            |
 
 ### Some basics
 

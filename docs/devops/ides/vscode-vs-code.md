@@ -3,7 +3,7 @@ slug: /devops/ides/vscode-vs-code
 title: Essential VSCode Resources and Tips
 description: Explore VSCode debugging, online environments, and tools for effective coding and development in Python and beyond.
 created: 2023-03-05
-updated: 2026-11-17
+updated: 2026-12-12
 ---
 Remove empty lines - `Regex - ^(s)*$`
 
@@ -175,9 +175,10 @@ https://www.youtube.com/watch?v=ifTF3ags0XI
     "editor.renderWhitespace": "all",
     "files.exclude": {
         "**/__pycache__": true
-    }
+    },
   "terminal.integrated.scrollback": 10000,
   "python.terminal.activateEnvironment": false,
-  "workbench.browser.openLocalhostLinks": true,
+  "workbench.browser.openLocalhostLinks": false,
+  "workbench.externalBrowser": "chrome",
 }
 ```

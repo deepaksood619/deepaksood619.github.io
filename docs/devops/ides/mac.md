@@ -3,7 +3,7 @@ slug: /devops/ides/mac
 title: Essential Mac Shortcuts and Tips
 description: Discover essential Mac shortcuts for screenshots, quick commands, and more to enhance your productivity and streamline your workflow.
 created: 2023-03-05
-updated: 2026-12-11
+updated: 2026-12-12
 ---
 Apple's built-in **Universal Control** feature
 
@@ -134,6 +134,11 @@ Open two instance of same application - **open -n MQTT.fx.app**
 - ~~Irvue~~
 - ~~Onenote~~
 - Obsidian
+	- After installation local only settings
+		- Meld Encrypt
+			- Remember passwords by - Obsidian keychain
+		- Templater
+			- Trigger Templater on new file creation - turn on
 - **VSCode / Visual Studio Code**
 
    Open the Command Palette(⇧⌘P) and type 'shell command' to find the Shell Command: Install 'code' command in PATH command.
@@ -448,6 +453,10 @@ Unchecking the "**Play user interface sound effects**" doesn't disable all sound
 	- battery
 		- prevent automatic sleeping on power adapter when the display is off
 		- optimise video streaming while on battery
+	- lock screen
+		- Turn display off on battery when inactive - For 30 minutes
+		- Turn display off on power adapter when inactive - For 1 hour
+		- Require password after screen saver begins or display is turned off - Immediately
 
 #### Setting up Shell
 
