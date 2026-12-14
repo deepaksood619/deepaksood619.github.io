@@ -9,7 +9,7 @@ updated: 2024-01-15
 - [Lambda Expressions](lambda-expressions)
 - [Reflection](reflection)
 - [Defining Constants](defining-constants)
-- [Collections](collections)
+- [Collections](languages/java/collections.md)
 - [Hash Collection](hash-collection)
 - [Concurrency](concurrency)
 - [Threading in JavaFX](threading-in-javafx)

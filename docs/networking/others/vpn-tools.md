@@ -3,7 +3,7 @@ slug: /networking/others/vpn-tools
 title: Essential VPN Tools Overview
 description: Discover essential VPN tools like OpenVPN for secure connections, key exchange, and bypassing network barriers.
 created: 2023-03-05
-updated: 2026-05-18
+updated: 2026-12-15
 ---
 ## Openvpn
 
@@ -40,6 +40,9 @@ ngrok http 8000
 [ngrok: AI & API Gateway \| Secure Tunnels & Traffic](https://ngrok.com/)
 
 https://github.com/inconshreveable/ngrok
+
+Others - [GitHub - cloudflare/cloudflared: Cloudflare Tunnel client · GitHub](https://github.com/cloudflare/cloudflared)
+- [Cloudflare Tunnel · Cloudflare One docs](https://developers.cloudflare.com/cloudflare-one/networks/connectors/cloudflare-tunnel/)
 
 ## Secure access service edge (SASE) model
 
