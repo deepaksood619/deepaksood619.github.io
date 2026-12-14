@@ -151,7 +151,9 @@ Open two instance of same application - **open -n MQTT.fx.app**
     - terminal.integrated.scrollback - 100000
     - Window: Open Folders In New Window - On
 
-- **Google Drive for mac**
+- **Google Drive for mac** / Google Drive for Desktop
+	- Preferences - Mirror files
+	- Sync office folder in obsidian
 - Whatsapp mac app
 - Freedownloadmanager - FDM
 	- Preferences

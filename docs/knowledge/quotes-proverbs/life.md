@@ -3,7 +3,7 @@ slug: /knowledge/quotes-proverbs/life
 title: Life
 description: Explore the philosophy of life, success, and money, highlighting the importance of giving, learning, and overcoming fear for a fulfilling existence.
 created: 2023-03-05
-updated: 2026-11-23
+updated: 2026-12-13
 ---
 It’s almost always about money.
 
@@ -1228,5 +1228,7 @@ You can attract luck simply by sharing your work publicly.
 Do what you can, with what you have, where you are - Theodore Roosevelt
 
 How much of what we consider normal simply depends on where we grew up?
+
+"If you ever see a lion, go near it. It's perfectly safe. but chickens and ducks? run. They will eat you alive", said the worm. People advise based on their reality.
 
 ## End

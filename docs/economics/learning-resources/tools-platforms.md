@@ -3,7 +3,7 @@ slug: /economics/learning-resources/tools-platforms
 title: Tools
 description: Discover essential tools for stock market analysis, including FII/DII data, stock screeners, and AI chat assistance for informed investment decisions.
 created: 2025-01-16
-updated: 2026-10-02
+updated: 2026-12-12
 ---
 - [FII DII Data based on activity on NSE, BSE](https://web.stockedge.com/fii-activity)
 - [Market Monitor \| Tijori Finance](https://www.tijorifinance.com/in/markets?sort_column=1D&sort_type=asc)
@@ -80,6 +80,7 @@ updated: 2026-10-02
 
 ### AI Tools
 
+- [GitHub - Jakeschincariol/day-trader-skill: 11 Claude skills for day trading: scan thousands of charts, track breaking news, time every entry and exit, and replay every outcome before you risk a dollar. · GitHub](https://github.com/jakeschincariol/day-trader-skill)
 - [GitHub - TauricResearch/TradingAgents: TradingAgents: Multi-Agents LLM Financial Trading Framework · GitHub](https://github.com/TauricResearch/TradingAgents) ⭐ 111k
 - [GitHub - Fincept-Corporation/FinceptTerminal: FinceptTerminal is a modern finance application offering advanced market analytics, investment research, and economic data tools, designed for interactive exploration and data-driven decision-making in a user-friendly environment. · GitHub](https://github.com/Fincept-Corporation/FinceptTerminal) ⭐ 32k
 - [GitHub - tradermonty/claude-trading-skills: Claude Code skills for equity investors and traders — market analysis, technical charting, economic calendars, screeners, and trading strategy development. · GitHub](https://github.com/tradermonty/claude-trading-skills) ⭐ 3.0k

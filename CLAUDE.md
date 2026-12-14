@@ -75,15 +75,19 @@ All content lives in `/docs`, organized into topic folders (`ai/`, `algorithms/`
 
 ## Vault Search (obsidian-hybrid-search)
 
-`obsidian-hybrid-search` (see `docs/devops/ides/obsidian.md`) is installed globally (`npm install -g obsidian-hybrid-search`) and indexes this vault (`docs/`) with hybrid BM25 + local semantic embeddings (`Xenova/multilingual-e5-small`, no API key). It **cannot be registered as an MCP server** here — Confluent's Claude Code enterprise policy blocks `claude mcp add` at every scope (user/project/local). Use the CLI directly instead:
+`obsidian-hybrid-search` (see `docs/devops/ides/obsidian.md`) is installed globally (`npm install -g obsidian-hybrid-search`) and indexes the vault (`docs/`; the db lives at `docs/.obsidian-hybrid-search.db`, and result paths are vault-relative, e.g. `economics/...`, not `docs/economics/...`) with hybrid BM25 + local semantic embeddings (`Xenova/multilingual-e5-small`, no API key). It **cannot be registered as an MCP server** here — Confluent's Claude Code enterprise policy blocks `claude mcp add` at every scope (user/project/local). Use the CLI directly instead:
 
 ```bash
 # from repo root, always point --db at the vault's db file
 obsidian-hybrid-search --db docs/.obsidian-hybrid-search.db search "<query>"
 obsidian-hybrid-search --db docs/.obsidian-hybrid-search.db read <vault-relative-path>
 obsidian-hybrid-search --db docs/.obsidian-hybrid-search.db status   # indexed note/chunk counts
-obsidian-hybrid-search --db docs/.obsidian-hybrid-search.db reindex  # after bulk content changes
+OBSIDIAN_VAULT_PATH="$PWD/docs" OBSIDIAN_INCLUDE_PATTERNS="<private-folder-glob>" obsidian-hybrid-search --db docs/.obsidian-hybrid-search.db reindex  # after bulk content changes
 ```
+
+The index also covers the local-only private folder described in the office guidance above, because it is gitignored and the tool skips gitignored files by default. Every `reindex` must therefore set `OBSIDIAN_INCLUDE_PATTERNS` to that folder's glob (vault-relative: the folder name followed by `/**`), and `OBSIDIAN_VAULT_PATH` to the `docs/` directory, or those notes get dropped from the index. The db file is gitignored, so it is never committed or published. Treat search hits from the private folder as private: never quote, link or copy them into public notes.
+
+**If the db is missing or search fails** (command not found, db not found, errors, empty or clearly irrelevant results, stale `last_indexed` in `status`): tell the user plainly that semantic search is not working and why, then fall back to `grep`/`Explore`, saying that you did. Never silently fall back or imply the search ran.
 
 Prefer this over `grep`/`Explore` for semantic/fuzzy lookups across the vault (e.g. "find notes related to X" style queries) — it ranks by meaning, title, tags, and aliases, not just literal text match. General rule for this repo: **if a capability would normally be an MCP server and MCP registration is blocked by policy, fall back to invoking the same tool's CLI directly via Bash.**
 
